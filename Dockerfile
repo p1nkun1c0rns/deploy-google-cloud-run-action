@@ -1,8 +1,1 @@
-FROM google/cloud-sdk:594.0.1-alpine
-
-COPY entrypoint.sh /entrypoint.sh
-RUN wget -q https://github.com/stedolan/jq/releases/download/jq-1.8.1/jq-linux-amd64 -O /usr/bin/jq && \
-    chmod a+x /usr/bin/jq && \
-    chmod a+x /entrypoint.sh
-
-ENTRYPOINT ["/entrypoint.sh"]
+FROM quay.io/heubeck/deploy-google-cloud-run-action:v1.22.1
